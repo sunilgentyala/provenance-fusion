@@ -135,5 +135,24 @@ class FusionProperties(unittest.TestCase):
             v=[rng.random() for _ in range(n)]
             self.assertLessEqual(abs(sum(v)/n-sum(v[1:])/(n-1)),1/n+1e-12)
 
+    def test_one_forged_link_can_make_envelope_vacuous(self):
+        # A merge at a low threshold gives a one-group hypothesis. Deleting its only group
+        # leaves nothing, so the family envelope is [0,1] even though the true partition is in the family.
+        e=[Evidence('a','a',.1),Evidence('b','b',.2),Evidence('c','c',.1),Evidence('d','d',.1)]
+        links=[Link('c','d',1.,True),Link('a','c',.6),Link('b','c',.6)]
+        r=fuse(e,links,1)
+        self.assertEqual((r.lower,r.upper),(0.,1.));self.assertEqual(decision(r),'defer')
+        self.assertEqual(r.min_groups,1)
+        honest=fuse(e,[Link('c','d',1.,True)],1)
+        self.assertLess(honest.upper,.5)
+
+    def test_extra_hypotheses_never_narrow_the_interval(self):
+        rng=random.Random(5)
+        for _ in range(100):
+            n=rng.randint(3,7);e=[Evidence(str(i),str(i),rng.random()) for i in range(n)]
+            links=[Link(str(i),str(j),rng.random()) for i in range(n) for j in range(i+1,n) if rng.random()<.3]
+            narrow=fuse(e,links,1,(.55,));wide=fuse(e,links,1,(.25,.55,.85))
+            self.assertLessEqual(wide.lower,narrow.lower+1e-12);self.assertGreaterEqual(wide.upper,narrow.upper-1e-12)
+
 
 if __name__=='__main__':unittest.main()

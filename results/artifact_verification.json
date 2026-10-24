@@ -31,10 +31,14 @@
     "Public corpus counted",
     "External attack texts counted",
     "Corpus hash matches the pinned record",
+    "Live pipeline has 100 attack and 100 benign cases",
+    "Live pipeline retains every reply (S, A, B, C, D, Cp, Dp for 200 cases)",
+    "Live reviewer scores are probabilities",
+    "Live fusion results cover 200 cases and 200 splits",
     "Unit test suite passed"
   ],
-  "count": 31,
+  "count": 35,
   "controlled_episodes": 220000,
   "test_episodes": 132000,
-  "property_tests": 20
+  "property_tests": 22
 }

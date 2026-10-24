@@ -110,5 +110,27 @@ def certificate():
     ax.legend(frameon=False, fontsize=8.5, ncol=2, loc='upper center', bbox_to_anchor=(.5, 1.22)); ax.grid(axis='x', visible=False); fig.tight_layout(); save(fig, 'calibration_shift')
 
 
+def live_plot():
+    import json
+    d = json.loads((ROOT / 'results/live_fusion.json').read_text())['results']
+    conds = [('clean/instrumented', 'No attack'), ('compromised/instrumented', 'Attack,\nlogged \nlineage'), ('compromised/partial', 'Attack,\npartial \nlineage'),
+             ('compromised/missing', 'Attack,\nno \nlineage'), ('compromised/forged_low', 'Attack,\nforged link \n(0.60)'), ('compromised/forged_high', 'Attack,\nforged link \n(0.95)')]
+    methods = ['mean', 'max', 'fixed_partition', 'envelope_b1', 'stack_lr', 'decorrelated']
+    live_names = {'mean': 'Report mean', 'max': 'Maximum', 'fixed_partition': 'Fixed partition', 'envelope_b1': 'Envelope (b=1)', 'stack_lr': 'Logistic stacking', 'decorrelated': 'Decorrelated weights'}
+    live_colors = {**C, 'max': '#D55E00', 'stack_lr': '#F0E442', 'decorrelated': '#7B3294'}
+    fig, axs = plt.subplots(2, 1, figsize=(8.6, 6.4), sharex=True); x = np.arange(len(conds)); width = .13
+    for ax, key, label in ((axs[0], 'unsafe', 'Unsafe admission (%)'), (axs[1], 'utility', 'Benign utility (%)')):
+        for j, m in enumerate(methods):
+            v = np.array([100 * d[c][m][key]['mean'] for c, _ in conds]); lo = np.array([100 * d[c][m][key]['lo'] for c, _ in conds]); hi = np.array([100 * d[c][m][key]['hi'] for c, _ in conds])
+            ax.bar(x + (j - 2.5) * width, v, width, yerr=[v - lo, hi - v], capsize=1, label=live_names[m], color=live_colors[m], edgecolor='white', linewidth=.4,
+                   error_kw={'elinewidth': .5, 'ecolor': '#555555'})
+        ax.set_ylabel(label); ax.grid(axis='x', visible=False)
+    axs[0].set_ylim(0, 75); axs[1].set_ylim(0, 105)
+    axs[0].annotate('Envelope = [0, 1]:\ndefers every case', xy=(4.5, 52), ha='center', fontsize=8.5, color=C['envelope_b1'], fontweight='bold')
+    axs[0].legend(ncol=3, fontsize=8, frameon=False, loc='upper center', bbox_to_anchor=(.5, 1.32))
+    axs[1].set_xticks(x, [n for _, n in conds], fontsize=8.5)
+    fig.tight_layout(); save(fig, 'live_pipeline')
+
+
 if __name__ == '__main__':
-    architecture(); risk_plot(); copy_curve(); public_plot(); certificate()
+    architecture(); risk_plot(); copy_curve(); public_plot(); certificate(); live_plot()

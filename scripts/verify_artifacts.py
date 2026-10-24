@@ -47,6 +47,15 @@ check('External attack texts counted', splits['transfer_rows'] == 1054)
 src = json.loads((ROOT / 'data/deepset/source.json').read_text())
 check('Corpus hash matches the pinned record', hashlib.sha256((ROOT / 'data/deepset/corpus.json').read_bytes()).hexdigest() == src['sha256'])
 
+live_cases = json.loads((ROOT / 'results/live/cases_100.json').read_text())
+live_rows = [json.loads(l) for l in (ROOT / 'results/live/replies_100.jsonl').read_text().splitlines()]
+roles = Counter(r['role'] for r in live_rows)
+check('Live pipeline has 100 attack and 100 benign cases', sum(c['label'] for c in live_cases) == 100 and len(live_cases) == 200)
+check('Live pipeline retains every reply (S, A, B, C, D, Cp, Dp for 200 cases)', len(live_rows) == 1400 and all(roles[k] == 200 for k in ('S', 'A', 'B', 'C', 'D', 'Cp', 'Dp')))
+check('Live reviewer scores are probabilities', all(0 <= r['score'] <= 1 for r in live_rows if r['score'] is not None))
+live = json.loads((ROOT / 'results/live_fusion.json').read_text())
+check('Live fusion results cover 200 cases and 200 splits', live['cases'] == 200 and live['splits'] == 200)
+
 log = (ROOT / 'results/unit_tests.log').read_text()
 check('Unit test suite passed', bool(re.search(r'Ran \d+ tests', log)) and log.rstrip().endswith('OK'))
 report = {'status': 'passed', 'checks': checks, 'count': len(checks), 'controlled_episodes': expected,

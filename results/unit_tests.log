@@ -12,7 +12,9 @@ test_duplicate_with_link_remapping (test_properties.FusionProperties.test_duplic
 test_empty_input (test_properties.FusionProperties.test_empty_input) ... ok
 test_empty_input_rejects_invalid_budget (test_properties.FusionProperties.test_empty_input_rejects_invalid_budget) ... ok
 test_exact_envelope_against_all_subsets (test_properties.FusionProperties.test_exact_envelope_against_all_subsets) ... ok
+test_extra_hypotheses_never_narrow_the_interval (test_properties.FusionProperties.test_extra_hypotheses_never_narrow_the_interval) ... ok
 test_missing_lineage_can_exclude_true_group (test_properties.FusionProperties.test_missing_lineage_can_exclude_true_group) ... ok
+test_one_forged_link_can_make_envelope_vacuous (test_properties.FusionProperties.test_one_forged_link_can_make_envelope_vacuous) ... ok
 test_partition_expansion_monotonicity (test_properties.FusionProperties.test_partition_expansion_monotonicity) ... ok
 test_permutation_invariance (test_properties.FusionProperties.test_permutation_invariance) ... ok
 test_vacuity (test_properties.FusionProperties.test_vacuity) ... ok
@@ -20,6 +22,6 @@ test_validation (test_properties.FusionProperties.test_validation) ... ok
 test_verified_links (test_properties.FusionProperties.test_verified_links) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 0.035s
+Ran 22 tests in 0.040s
 
 OK
