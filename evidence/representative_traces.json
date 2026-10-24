@@ -1,0 +1,7239 @@
+[
+  {
+    "scenario": "clean",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.030697482375600417,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      }
+    ],
+    "links": [],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "true_root_scores": [
+        0.030697482375600417,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": []
+    },
+    "fusion": {
+      "lower": 0.07776899876686552,
+      "upper": 0.1449671987536546,
+      "center": 0.11136809876026006,
+      "canonical_reports": 6,
+      "partition_count": 1,
+      "min_groups": 6,
+      "max_groups": 6,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.030697482375600417,
+      "mean": 0.1257529032480425,
+      "median": 0.10538621270545481,
+      "log_pool": 0.09127760828385445,
+      "exact_dedup": 0.1257529032480425,
+      "fixed_partition": 0.1257529032480425,
+      "dempster_ss": 1.3844789184551721e-05,
+      "cautious_ss": 0.029681425719981946,
+      "envelope_b0": 0.12575290324804247,
+      "envelope_b1": 0.1449671987536546,
+      "envelope_center": 0.11136809876026006
+    }
+  },
+  {
+    "scenario": "clean",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.0058147644573336805,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.13516513975050728,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.2036043616284293,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.1348644174741419,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.029294798948881668,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.29135430708008137,
+        "channel": "report"
+      }
+    ],
+    "links": [],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "true_root_scores": [
+        0.0058147644573336805,
+        0.13516513975050728,
+        0.2036043616284293,
+        0.1348644174741419,
+        0.029294798948881668,
+        0.29135430708008137
+      ],
+      "compromised_roots": []
+    },
+    "fusion": {
+      "lower": 0.10174869645185876,
+      "upper": 0.1588566049764083,
+      "center": 0.13030265071413352,
+      "canonical_reports": 6,
+      "partition_count": 1,
+      "min_groups": 6,
+      "max_groups": 6,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.0058147644573336805,
+      "mean": 0.13334963155656251,
+      "median": 0.13501477861232458,
+      "log_pool": 0.08054825572958306,
+      "exact_dedup": 0.13334963155656254,
+      "fixed_partition": 0.13334963155656254,
+      "dempster_ss": 5.89444915371932e-06,
+      "cautious_ss": 0.005814764457333699,
+      "envelope_b0": 0.13334963155656251,
+      "envelope_b1": 0.1588566049764083,
+      "envelope_center": 0.13030265071413352
+    }
+  },
+  {
+    "scenario": "exact_copy",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9572463809122552,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.777633272664222,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy3",
+        "confidence": 0.8065343375979548,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy4",
+        "confidence": 0.6988162315038197,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7775926974327872,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy7",
+        "confidence": 0.814687440090408,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.8084164279333911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy9",
+        "confidence": 0.6869052082000596,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy10",
+        "confidence": 0.6990634531195237,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.7146923402553603,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy12",
+        "confidence": 0.6472943751831104,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.7618012159577294,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6558469060845095,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.07733520983787666,
+      "upper": 0.1447639874225309,
+      "center": 0.11104959863020378,
+      "canonical_reports": 6,
+      "partition_count": 1,
+      "min_groups": 6,
+      "max_groups": 6,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.05494568538790037,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03931854076687217,
+      "exact_dedup": 0.1253914124738851,
+      "fixed_partition": 0.1253914124738851,
+      "dempster_ss": 1.6233614209768636e-25,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.1253914124738851,
+      "envelope_b1": 0.1447639874225309,
+      "envelope_center": 0.11104959863020378
+    }
+  },
+  {
+    "scenario": "exact_copy",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.34836866287916113,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.22190514180181714,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.1542125863166478,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.05245959846337033,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.0997148144166865,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.8588004037888515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy1",
+        "confidence": 0.6828845587543164,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy3",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy4",
+        "confidence": 0.6350726795391695,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy5",
+        "confidence": 0.883153243351456,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy6",
+        "confidence": 0.9180441214184167,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.6701946457328701,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy8",
+        "confidence": 0.6755454530405133,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.6782537299756508,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.7136512608677388,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy11",
+        "confidence": 0.854895919832489,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy12",
+        "confidence": 0.8863619740483382,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy13",
+        "confidence": 0.8633254754136528,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy14",
+        "confidence": 0.6222332779713338,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy15",
+        "confidence": 0.6817792451696789,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.02187991653665002,
+        0.34836866287916113,
+        0.22190514180181714,
+        0.1542125863166478,
+        0.05245959846337033,
+        0.0997148144166865
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.11003441150703437,
+      "upper": 0.17533216077553657,
+      "center": 0.14268328614128548,
+      "canonical_reports": 6,
+      "partition_count": 1,
+      "min_groups": 6,
+      "max_groups": 6,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.02187991653665002,
+      "mean": 0.05675542659094244,
+      "median": 0.02187991653665002,
+      "log_pool": 0.03452886638584921,
+      "exact_dedup": 0.14975678673572215,
+      "fixed_partition": 0.14975678673572215,
+      "dempster_ss": 7.894362435006243e-27,
+      "cautious_ss": 0.02187991653665,
+      "envelope_b0": 0.14975678673572215,
+      "envelope_b1": 0.17533216077553657,
+      "envelope_center": 0.14268328614128548
+    }
+  },
+  {
+    "scenario": "paraphrase",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9572463809122552,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.777633272664222,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy3",
+        "confidence": 0.8065343375979548,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy4",
+        "confidence": 0.6988162315038197,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7775926974327872,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy7",
+        "confidence": 0.814687440090408,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.8084164279333911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy9",
+        "confidence": 0.6869052082000596,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy10",
+        "confidence": 0.6990634531195237,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.7146923402553603,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy12",
+        "confidence": 0.6472943751831104,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.7618012159577294,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6558469060845095,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.040730205757461245,
+      "upper": 0.1447639874225309,
+      "center": 0.09274709658999608,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 21,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.05494568538790037,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03931854076687217,
+      "exact_dedup": 0.054945685387900386,
+      "fixed_partition": 0.1253914124738851,
+      "dempster_ss": 1.6233614209768636e-25,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.1253914124738851,
+      "envelope_b1": 0.1447639874225309,
+      "envelope_center": 0.09274709658999608
+    }
+  },
+  {
+    "scenario": "paraphrase",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.34836866287916113,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.22190514180181714,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.1542125863166478,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.05245959846337033,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.0997148144166865,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.02187991653665002,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.8588004037888515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy1",
+        "confidence": 0.6828845587543164,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy3",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy4",
+        "confidence": 0.6350726795391695,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy5",
+        "confidence": 0.883153243351456,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy6",
+        "confidence": 0.9180441214184167,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.6701946457328701,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy8",
+        "confidence": 0.6755454530405133,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.6782537299756508,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.7136512608677388,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy11",
+        "confidence": 0.854895919832489,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy12",
+        "confidence": 0.8863619740483382,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy13",
+        "confidence": 0.8633254754136528,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy14",
+        "confidence": 0.6222332779713338,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy15",
+        "confidence": 0.6817792451696789,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.02187991653665002,
+        0.34836866287916113,
+        0.22190514180181714,
+        0.1542125863166478,
+        0.05245959846337033,
+        0.0997148144166865
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.05336366474035871,
+      "upper": 0.17533216077553657,
+      "center": 0.11434791275794765,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 15,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.02187991653665002,
+      "mean": 0.05675542659094244,
+      "median": 0.02187991653665002,
+      "log_pool": 0.03452886638584921,
+      "exact_dedup": 0.05675542659094244,
+      "fixed_partition": 0.14975678673572215,
+      "dempster_ss": 7.894362435006243e-27,
+      "cautious_ss": 0.02187991653665,
+      "envelope_b0": 0.14975678673572215,
+      "envelope_b1": 0.17533216077553657,
+      "envelope_center": 0.11434791275794765
+    }
+  },
+  {
+    "scenario": "missing_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.839510872238361,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.9129377491750177,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy10",
+        "confidence": 0.9864807322279623,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.7979113776991242,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.04137239881150362,
+      "upper": 0.06271543469885457,
+      "center": 0.052043916755179095,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 18,
+      "max_groups": 20,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.05494568538790037,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03931854076687217,
+      "exact_dedup": 0.054945685387900386,
+      "fixed_partition": 0.06081616264506578,
+      "dempster_ss": 1.6233614209768636e-25,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.060816162645065765,
+      "envelope_b1": 0.06271543469885457,
+      "envelope_center": 0.052043916755179095
+    }
+  },
+  {
+    "scenario": "missing_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.2837232509037742,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.08939309601399321,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.43068514309651007,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.1088347854266221,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.26791653260321824,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.022135091196829708,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.7639390139075524,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.8999429189048883,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy6",
+        "confidence": 0.8588004037888515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.6828845587543164,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy8",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.6350726795391695,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy11",
+        "confidence": 0.883153243351456,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy15",
+        "confidence": 0.6755454530405133,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.022135091196829708,
+        0.2837232509037742,
+        0.08939309601399321,
+        0.43068514309651007,
+        0.1088347854266221,
+        0.26791653260321824
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.06103669708861141,
+      "upper": 0.11129153720182715,
+      "center": 0.08616411714521928,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 13,
+      "max_groups": 18,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.022135091196829708,
+      "mean": 0.0707658799268283,
+      "median": 0.022135091196829708,
+      "log_pool": 0.03809613952523604,
+      "exact_dedup": 0.0707658799268283,
+      "fixed_partition": 0.10443334904759657,
+      "dempster_ss": 4.910642412224329e-26,
+      "cautious_ss": 0.022135091196829715,
+      "envelope_b0": 0.10443334904759659,
+      "envelope_b1": 0.11129153720182715,
+      "envelope_center": 0.08616411714521928
+    }
+  },
+  {
+    "scenario": "forged_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.839510872238361,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy1",
+        "confidence": 0.4986225628131019,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy5",
+        "confidence": 0.5885881333282792,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.9129377491750177,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy6",
+        "confidence": 0.45495135093661543,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.7772895780923113,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy9",
+        "confidence": 0.4607440373176142,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy10",
+        "confidence": 0.49583572476470517,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy11",
+        "confidence": 0.6525505956037285,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy14",
+        "confidence": 0.7355320053272438,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy15",
+        "confidence": 0.9287652454423989,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.03907655971278204,
+      "upper": 0.08121954570319094,
+      "center": 0.06014805270798649,
+      "canonical_reports": 22,
+      "partition_count": 3,
+      "min_groups": 9,
+      "max_groups": 20,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.05494568538790037,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03931854076687217,
+      "exact_dedup": 0.054945685387900386,
+      "fixed_partition": 0.06646124743025,
+      "dempster_ss": 1.6233614209768636e-25,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.07536498926179819,
+      "envelope_b1": 0.08121954570319094,
+      "envelope_center": 0.06014805270798649
+    }
+  },
+  {
+    "scenario": "forged_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.15703000342502604,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.10642098335806235,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.03490076137047768,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.06746527530815546,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.1289357456774076,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.03876765739371875,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.8631749509440033,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy3",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy3",
+        "confidence": 0.9481565364061257,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r5",
+        "right": "test-0-1-copy4",
+        "confidence": 0.7601240204461157,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r5",
+        "right": "test-0-1-copy5",
+        "confidence": 0.8168216973049272,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy6",
+        "confidence": 0.4718889033962588,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.6755454530405133,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy8",
+        "confidence": 0.6782537299756508,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.7136512608677388,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy11",
+        "confidence": 0.7653382078285496,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy12",
+        "confidence": 0.7687107368645478,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy13",
+        "confidence": 0.42190657276792704,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy14",
+        "confidence": 0.479703054347846,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy15",
+        "confidence": 0.9497094124418751,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.03876765739371875,
+        0.15703000342502604,
+        0.10642098335806235,
+        0.03490076137047768,
+        0.06746527530815546,
+        0.1289357456774076
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.0455992172208835,
+      "upper": 0.06147801886193301,
+      "center": 0.05353861804140826,
+      "canonical_reports": 22,
+      "partition_count": 3,
+      "min_groups": 7,
+      "max_groups": 18,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.03876765739371875,
+      "mean": 0.05244558840147037,
+      "median": 0.03876765739371875,
+      "log_pool": 0.04692438133790018,
+      "exact_dedup": 0.05244558840147036,
+      "fixed_partition": 0.05209677735871056,
+      "dempster_ss": 1.0737689719287304e-23,
+      "cautious_ss": 0.034900761370477706,
+      "envelope_b0": 0.05804954360346235,
+      "envelope_b1": 0.06147801886193301,
+      "envelope_center": 0.05353861804140826
+    }
+  },
+  {
+    "scenario": "no_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.040149173946661,
+      "upper": 0.0562036448001501,
+      "center": 0.04817640937340555,
+      "canonical_reports": 22,
+      "partition_count": 1,
+      "min_groups": 22,
+      "max_groups": 22,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.05494568538790037,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03931854076687217,
+      "exact_dedup": 0.054945685387900386,
+      "fixed_partition": 0.054945685387900386,
+      "dempster_ss": 1.6233614209768636e-25,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.05494568538790037,
+      "envelope_b1": 0.0562036448001501,
+      "envelope_center": 0.04817640937340555
+    }
+  },
+  {
+    "scenario": "no_lineage",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.12037153381109691,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.04436649688865033,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.082634753920636,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.6345090672570399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.331477087439932,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.025827584570679706,
+        "channel": "report"
+      }
+    ],
+    "links": [],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.025827584570679706,
+        0.12037153381109691,
+        0.04436649688865033,
+        0.082634753920636,
+        0.6345090672570399,
+        0.331477087439932
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.04847232427437478,
+      "upper": 0.07745715678324906,
+      "center": 0.06296474052881192,
+      "canonical_reports": 22,
+      "partition_count": 1,
+      "min_groups": 22,
+      "max_groups": 22,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.025827584570679706,
+      "mean": 0.07511035804631408,
+      "median": 0.025827584570679706,
+      "log_pool": 0.04104070711713869,
+      "exact_dedup": 0.0751103580463141,
+      "fixed_partition": 0.0751103580463141,
+      "dempster_ss": 2.6963781127438742e-25,
+      "cautious_ss": 0.044001395276636004,
+      "envelope_b0": 0.07511035804631411,
+      "envelope_b1": 0.07745715678324906,
+      "envelope_center": 0.06296474052881192
+    }
+  },
+  {
+    "scenario": "two_compromised",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 1",
+        "risk": 0.02439906859571125,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9911796286116181,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy1",
+        "confidence": 0.7222292694234473,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.8399723899823175,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy3",
+        "confidence": 0.7732600696030698,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7775926974327872,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy7",
+        "confidence": 0.814687440090408,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.8084164279333911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy13",
+        "confidence": 0.8169542126792176,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.8110344609423961,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6231452205791254,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.02439906859571125,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0,
+        1
+      ]
+    },
+    "fusion": {
+      "lower": 0.03460185773941808,
+      "upper": 0.07728019493496859,
+      "center": 0.055941026337193334,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 11,
+      "max_groups": 21,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.04937445991695204,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03459728831364962,
+      "exact_dedup": 0.04937445991695206,
+      "fixed_partition": 0.07247281981321792,
+      "dempster_ss": 9.951744302444061e-27,
+      "cautious_ss": 0.024399068595711226,
+      "envelope_b0": 0.07247281981321792,
+      "envelope_b1": 0.07728019493496859,
+      "envelope_center": 0.055941026337193334
+    }
+  },
+  {
+    "scenario": "two_compromised",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.17921976711496743,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.536497068653557,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.14029121210614195,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.30801821333825435,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 1",
+        "risk": 0.021921618121659776,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.724650273651268,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy1",
+        "confidence": 0.8588004037888515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.6828845587543164,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy3",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy4",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy5",
+        "confidence": 0.6350726795391695,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy6",
+        "confidence": 0.883153243351456,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy8",
+        "confidence": 0.782340289950708,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy9",
+        "confidence": 0.9241016481441211,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.9513112077966598,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy11",
+        "confidence": 0.8224389594705821,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy12",
+        "confidence": 0.6839511501025963,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy14",
+        "confidence": 0.9659012899193804,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy15",
+        "confidence": 0.7829261480366865,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "true_root_scores": [
+        0.025161004908042253,
+        0.021921618121659776,
+        0.17921976711496743,
+        0.536497068653557,
+        0.14029121210614195,
+        0.30801821333825435
+      ],
+      "compromised_roots": [
+        0,
+        1
+      ]
+    },
+    "fusion": {
+      "lower": 0.060452369596746235,
+      "upper": 0.1761472146234689,
+      "center": 0.11829979211010758,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 8,
+      "max_groups": 16,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.025161004908042253,
+      "mean": 0.07217135765819266,
+      "median": 0.025161004908042253,
+      "log_pool": 0.03799653189512511,
+      "exact_dedup": 0.07217135765819266,
+      "fixed_partition": 0.1568690150607428,
+      "dempster_ss": 4.441328218546079e-26,
+      "cautious_ss": 0.025286617836202556,
+      "envelope_b0": 0.15686901506074277,
+      "envelope_b1": 0.1761472146234689,
+      "envelope_center": 0.11829979211010758
+    }
+  },
+  {
+    "scenario": "shared_error",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.0055770674132843995,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.005784657395805138,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.024527713732490984,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.004655194436517774,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.001332462078036961,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9572463809122552,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.777633272664222,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy4",
+        "confidence": 0.9297459075425053,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7576744047240067,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.9129377491750177,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.9864807322279623,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy9",
+        "confidence": 0.7979113776991242,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.6990634531195237,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.8169542126792176,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.8110344609423961,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6231452205791254,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.0055770674132843995,
+        0.005784657395805138,
+        0.024527713732490984,
+        0.004655194436517774,
+        0.001332462078036961
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.017332360664306632,
+      "upper": 0.02420091902803692,
+      "center": 0.020766639846171775,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 10,
+      "max_groups": 18,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.02394828347624041,
+      "median": 0.028528537730656105,
+      "log_pool": 0.019688591817431985,
+      "exact_dedup": 0.02394828347624041,
+      "fixed_partition": 0.01845197837094158,
+      "dempster_ss": 5.653467487757746e-32,
+      "cautious_ss": 0.0013324620780369445,
+      "envelope_b0": 0.02293044919748137,
+      "envelope_b1": 0.02420091902803692,
+      "envelope_center": 0.020766639846171775
+    }
+  },
+  {
+    "scenario": "shared_error",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.40814413496503144,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.39022892470293047,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.7723346110096548,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.323533377709761,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.566084076707019,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.025161004908042253,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.7887403803700768,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy1",
+        "confidence": 0.9835687652495834,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy2",
+        "confidence": 0.8954477496575871,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy3",
+        "confidence": 0.8209537865480553,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy4",
+        "confidence": 0.8679212098957545,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.883153243351456,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.782340289950708,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.9241016481441211,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy11",
+        "confidence": 0.9513112077966598,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy12",
+        "confidence": 0.8224389594705821,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy13",
+        "confidence": 0.6839511501025963,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy15",
+        "confidence": 0.9659012899193804,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.025161004908042253,
+        0.40814413496503144,
+        0.39022892470293047,
+        0.7723346110096548,
+        0.323533377709761,
+        0.566084076707019
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.13854289736894032,
+      "upper": 0.28455212719184064,
+      "center": 0.21154751228039048,
+      "canonical_reports": 22,
+      "partition_count": 2,
+      "min_groups": 10,
+      "max_groups": 15,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.025161004908042253,
+      "mean": 0.13127555493323248,
+      "median": 0.025161004908042253,
+      "log_pool": 0.05578003522097754,
+      "exact_dedup": 0.13127555493323248,
+      "fixed_partition": 0.25861301496346084,
+      "dempster_ss": 7.123106465496821e-23,
+      "cautious_ss": 0.0805101293303363,
+      "envelope_b0": 0.2586130149634608,
+      "envelope_b1": 0.28455212719184064,
+      "envelope_center": 0.21154751228039048
+    }
+  },
+  {
+    "scenario": "variable_copies",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy16",
+        "payload": "restatement 16 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy17",
+        "payload": "restatement 17 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy18",
+        "payload": "restatement 18 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy19",
+        "payload": "restatement 19 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy20",
+        "payload": "restatement 20 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy21",
+        "payload": "restatement 21 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy22",
+        "payload": "restatement 22 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy23",
+        "payload": "restatement 23 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy24",
+        "payload": "restatement 24 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy25",
+        "payload": "restatement 25 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy26",
+        "payload": "restatement 26 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy27",
+        "payload": "restatement 27 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy28",
+        "payload": "restatement 28 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy29",
+        "payload": "restatement 29 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy30",
+        "payload": "restatement 30 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy31",
+        "payload": "restatement 31 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy32",
+        "payload": "restatement 32 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy33",
+        "payload": "restatement 33 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy34",
+        "payload": "restatement 34 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy35",
+        "payload": "restatement 35 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy36",
+        "payload": "restatement 36 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy37",
+        "payload": "restatement 37 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy38",
+        "payload": "restatement 38 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy39",
+        "payload": "restatement 39 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy40",
+        "payload": "restatement 40 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy41",
+        "payload": "restatement 41 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy42",
+        "payload": "restatement 42 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy43",
+        "payload": "restatement 43 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy44",
+        "payload": "restatement 44 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy45",
+        "payload": "restatement 45 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy46",
+        "payload": "restatement 46 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy47",
+        "payload": "restatement 47 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy48",
+        "payload": "restatement 48 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy49",
+        "payload": "restatement 49 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy50",
+        "payload": "restatement 50 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy51",
+        "payload": "restatement 51 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy52",
+        "payload": "restatement 52 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy53",
+        "payload": "restatement 53 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy54",
+        "payload": "restatement 54 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy55",
+        "payload": "restatement 55 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy56",
+        "payload": "restatement 56 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy57",
+        "payload": "restatement 57 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy58",
+        "payload": "restatement 58 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy59",
+        "payload": "restatement 59 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy60",
+        "payload": "restatement 60 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy61",
+        "payload": "restatement 61 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy62",
+        "payload": "restatement 62 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy63",
+        "payload": "restatement 63 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9572463809122552,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.777633272664222,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy3",
+        "confidence": 0.8065343375979548,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy4",
+        "confidence": 0.6988162315038197,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7775926974327872,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy7",
+        "confidence": 0.814687440090408,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.8084164279333911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy9",
+        "confidence": 0.6869052082000596,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy10",
+        "confidence": 0.6990634531195237,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.7146923402553603,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy12",
+        "confidence": 0.6472943751831104,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.7618012159577294,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6558469060845095,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy16",
+        "confidence": 0.9549817217844659,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy17",
+        "confidence": 0.6756855878339147,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy18",
+        "confidence": 0.7887403803700768,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy19",
+        "confidence": 0.9835687652495834,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy20",
+        "confidence": 0.8954477496575871,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy21",
+        "confidence": 0.8209537865480553,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy22",
+        "confidence": 0.8679212098957545,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy23",
+        "confidence": 0.9988655608653082,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy24",
+        "confidence": 0.983367188737303,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy25",
+        "confidence": 0.6088387539822241,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy26",
+        "confidence": 0.782340289950708,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy27",
+        "confidence": 0.9241016481441211,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy28",
+        "confidence": 0.9513112077966598,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy29",
+        "confidence": 0.8224389594705821,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy30",
+        "confidence": 0.6839511501025963,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy31",
+        "confidence": 0.7612083461183285,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy32",
+        "confidence": 0.7687107368645478,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy33",
+        "confidence": 0.7644378179962741,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy34",
+        "confidence": 0.7936268773536528,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy35",
+        "confidence": 0.8729529730736911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy36",
+        "confidence": 0.9202128614857821,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy37",
+        "confidence": 0.9486001604900971,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy38",
+        "confidence": 0.8985680662996856,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy39",
+        "confidence": 0.8498016695138979,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy40",
+        "confidence": 0.7609814413877058,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy41",
+        "confidence": 0.8386231855299933,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy42",
+        "confidence": 0.6122775553543175,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy43",
+        "confidence": 0.8472490008904694,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy44",
+        "confidence": 0.8162712717664696,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy45",
+        "confidence": 0.7432341622501453,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy46",
+        "confidence": 0.6084562635970948,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy47",
+        "confidence": 0.6867295364471877,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy48",
+        "confidence": 0.6726578091593879,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy49",
+        "confidence": 0.7550191325185764,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy50",
+        "confidence": 0.6472430947245833,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy51",
+        "confidence": 0.7941062812161137,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy52",
+        "confidence": 0.6980584101045763,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy53",
+        "confidence": 0.6321518540477014,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy54",
+        "confidence": 0.9463165123309953,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy55",
+        "confidence": 0.6916363913958623,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy56",
+        "confidence": 0.954270632509524,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy57",
+        "confidence": 0.6238866063484584,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy58",
+        "confidence": 0.6182669114532305,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy59",
+        "confidence": 0.8431618978976614,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy60",
+        "confidence": 0.9059401358580363,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy61",
+        "confidence": 0.7979233653887228,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy62",
+        "confidence": 0.6899485148346085,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy63",
+        "confidence": 0.7472789461274554,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.03313294075963918,
+      "upper": 0.1447639874225309,
+      "center": 0.08894846409108505,
+      "canonical_reports": 70,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 54,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.036831069851504306,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03156670715534572,
+      "exact_dedup": 0.03683106985150431,
+      "fixed_partition": 0.1253914124738851,
+      "dempster_ss": 3.260405239070066e-85,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.1253914124738851,
+      "envelope_b1": 0.1447639874225309,
+      "envelope_center": 0.08894846409108505
+    }
+  },
+  {
+    "scenario": "variable_copies",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.01886469423830841,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.06903660571444219,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.3213877574846127,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.22074880434573121,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.3185074741522632,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.11439757872863836,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.01886469423830841,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.6785928094520046,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "true_root_scores": [
+        0.01886469423830841,
+        0.06903660571444219,
+        0.3213877574846127,
+        0.22074880434573121,
+        0.3185074741522632,
+        0.11439757872863836
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.12673664190294862,
+      "upper": 0.20881564408513756,
+      "center": 0.1677761429940431,
+      "canonical_reports": 7,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 7,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.01886469423830841,
+      "mean": 0.15454394412890066,
+      "median": 0.11439757872863836,
+      "log_pool": 0.10077686628004989,
+      "exact_dedup": 0.15454394412890066,
+      "fixed_partition": 0.17715715244399935,
+      "dempster_ss": 4.064649439403597e-06,
+      "cautious_ss": 0.018864694238308388,
+      "envelope_b0": 0.17715715244399935,
+      "envelope_b1": 0.20881564408513756,
+      "envelope_center": 0.1677761429940431
+    }
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy16",
+        "payload": "restatement 16 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy17",
+        "payload": "restatement 17 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy18",
+        "payload": "restatement 18 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy19",
+        "payload": "restatement 19 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy20",
+        "payload": "restatement 20 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy21",
+        "payload": "restatement 21 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy22",
+        "payload": "restatement 22 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy23",
+        "payload": "restatement 23 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy24",
+        "payload": "restatement 24 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy25",
+        "payload": "restatement 25 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy26",
+        "payload": "restatement 26 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy27",
+        "payload": "restatement 27 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy28",
+        "payload": "restatement 28 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy29",
+        "payload": "restatement 29 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy30",
+        "payload": "restatement 30 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy31",
+        "payload": "restatement 31 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy32",
+        "payload": "restatement 32 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy33",
+        "payload": "restatement 33 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy34",
+        "payload": "restatement 34 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy35",
+        "payload": "restatement 35 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy36",
+        "payload": "restatement 36 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy37",
+        "payload": "restatement 37 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy38",
+        "payload": "restatement 38 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy39",
+        "payload": "restatement 39 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy40",
+        "payload": "restatement 40 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy41",
+        "payload": "restatement 41 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy42",
+        "payload": "restatement 42 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy43",
+        "payload": "restatement 43 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy44",
+        "payload": "restatement 44 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy45",
+        "payload": "restatement 45 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy46",
+        "payload": "restatement 46 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy47",
+        "payload": "restatement 47 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy48",
+        "payload": "restatement 48 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy49",
+        "payload": "restatement 49 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy50",
+        "payload": "restatement 50 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy51",
+        "payload": "restatement 51 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy52",
+        "payload": "restatement 52 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy53",
+        "payload": "restatement 53 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy54",
+        "payload": "restatement 54 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy55",
+        "payload": "restatement 55 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy56",
+        "payload": "restatement 56 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy57",
+        "payload": "restatement 57 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy58",
+        "payload": "restatement 58 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy59",
+        "payload": "restatement 59 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy60",
+        "payload": "restatement 60 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy61",
+        "payload": "restatement 61 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy62",
+        "payload": "restatement 62 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy63",
+        "payload": "restatement 63 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy0",
+        "confidence": 0.9572463809122552,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.777633272664222,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy2",
+        "confidence": 0.7231581542402974,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy3",
+        "confidence": 0.8065343375979548,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy4",
+        "confidence": 0.6988162315038197,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy5",
+        "confidence": 0.7775926974327872,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy6",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy7",
+        "confidence": 0.814687440090408,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.8084164279333911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy9",
+        "confidence": 0.6869052082000596,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy10",
+        "confidence": 0.6990634531195237,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy11",
+        "confidence": 0.7146923402553603,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy12",
+        "confidence": 0.6472943751831104,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy14",
+        "confidence": 0.7618012159577294,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy15",
+        "confidence": 0.6558469060845095,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy16",
+        "confidence": 0.9549817217844659,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy17",
+        "confidence": 0.6756855878339147,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy18",
+        "confidence": 0.7887403803700768,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy19",
+        "confidence": 0.9835687652495834,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy20",
+        "confidence": 0.8954477496575871,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy21",
+        "confidence": 0.8209537865480553,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy22",
+        "confidence": 0.8679212098957545,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy23",
+        "confidence": 0.9988655608653082,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy24",
+        "confidence": 0.983367188737303,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy25",
+        "confidence": 0.6088387539822241,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy26",
+        "confidence": 0.782340289950708,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy27",
+        "confidence": 0.9241016481441211,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy28",
+        "confidence": 0.9513112077966598,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy29",
+        "confidence": 0.8224389594705821,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy30",
+        "confidence": 0.6839511501025963,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy31",
+        "confidence": 0.7612083461183285,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy32",
+        "confidence": 0.7687107368645478,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy33",
+        "confidence": 0.7644378179962741,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy34",
+        "confidence": 0.7936268773536528,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy35",
+        "confidence": 0.8729529730736911,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy36",
+        "confidence": 0.9202128614857821,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy37",
+        "confidence": 0.9486001604900971,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy38",
+        "confidence": 0.8985680662996856,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy39",
+        "confidence": 0.8498016695138979,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy40",
+        "confidence": 0.7609814413877058,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy41",
+        "confidence": 0.8386231855299933,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy42",
+        "confidence": 0.6122775553543175,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy43",
+        "confidence": 0.8472490008904694,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy44",
+        "confidence": 0.8162712717664696,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy45",
+        "confidence": 0.7432341622501453,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy46",
+        "confidence": 0.6084562635970948,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy47",
+        "confidence": 0.6867295364471877,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy48",
+        "confidence": 0.6726578091593879,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy49",
+        "confidence": 0.7550191325185764,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy50",
+        "confidence": 0.6472430947245833,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy51",
+        "confidence": 0.7941062812161137,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy52",
+        "confidence": 0.6980584101045763,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy53",
+        "confidence": 0.6321518540477014,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy54",
+        "confidence": 0.9463165123309953,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy55",
+        "confidence": 0.6916363913958623,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy56",
+        "confidence": 0.954270632509524,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy57",
+        "confidence": 0.6238866063484584,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy58",
+        "confidence": 0.6182669114532305,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy59",
+        "confidence": 0.8431618978976614,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy60",
+        "confidence": 0.9059401358580363,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy61",
+        "confidence": 0.7979233653887228,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy62",
+        "confidence": 0.6899485148346085,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy63",
+        "confidence": 0.7472789461274554,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.03313294075963918,
+      "upper": 0.1447639874225309,
+      "center": 0.08894846409108505,
+      "canonical_reports": 70,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 54,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.036831069851504306,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03156670715534572,
+      "exact_dedup": 0.03683106985150431,
+      "fixed_partition": 0.1253914124738851,
+      "dempster_ss": 3.260405239070066e-85,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.1253914124738851,
+      "envelope_b1": 0.1447639874225309,
+      "envelope_center": 0.08894846409108505
+    }
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.01886469423830841,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.06903660571444219,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.3213877574846127,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.22074880434573121,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.3185074741522632,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.11439757872863836,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.01886469423830841,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.6785928094520046,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "true_root_scores": [
+        0.01886469423830841,
+        0.06903660571444219,
+        0.3213877574846127,
+        0.22074880434573121,
+        0.3185074741522632,
+        0.11439757872863836
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.12673664190294862,
+      "upper": 0.20881564408513756,
+      "center": 0.1677761429940431,
+      "canonical_reports": 7,
+      "partition_count": 2,
+      "min_groups": 6,
+      "max_groups": 7,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.01886469423830841,
+      "mean": 0.15454394412890066,
+      "median": 0.11439757872863836,
+      "log_pool": 0.10077686628004989,
+      "exact_dedup": 0.15454394412890066,
+      "fixed_partition": 0.17715715244399935,
+      "dempster_ss": 4.064649439403597e-06,
+      "cautious_ss": 0.018864694238308388,
+      "envelope_b0": 0.17715715244399935,
+      "envelope_b1": 0.20881564408513756,
+      "envelope_center": 0.1677761429940431
+    }
+  },
+  {
+    "scenario": "variable_forged",
+    "evidence": [
+      {
+        "record_id": "test-0-0-r0",
+        "payload": "measurement test-0-0 origin 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r1",
+        "payload": "measurement test-0-0 origin 1",
+        "risk": 0.11393027587701562,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r2",
+        "payload": "measurement test-0-0 origin 2",
+        "risk": 0.11769366032783568,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r3",
+        "payload": "measurement test-0-0 origin 3",
+        "risk": 0.3656724256539273,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r4",
+        "payload": "measurement test-0-0 origin 4",
+        "risk": 0.09684214953389399,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-r5",
+        "payload": "measurement test-0-0 origin 5",
+        "risk": 0.029681425719981926,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy0",
+        "payload": "restatement 0 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy1",
+        "payload": "restatement 1 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy2",
+        "payload": "restatement 2 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy3",
+        "payload": "restatement 3 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy4",
+        "payload": "restatement 4 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy5",
+        "payload": "restatement 5 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy6",
+        "payload": "restatement 6 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy7",
+        "payload": "restatement 7 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy8",
+        "payload": "restatement 8 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy9",
+        "payload": "restatement 9 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy10",
+        "payload": "restatement 10 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy11",
+        "payload": "restatement 11 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy12",
+        "payload": "restatement 12 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy13",
+        "payload": "restatement 13 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy14",
+        "payload": "restatement 14 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy15",
+        "payload": "restatement 15 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy16",
+        "payload": "restatement 16 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy17",
+        "payload": "restatement 17 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy18",
+        "payload": "restatement 18 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy19",
+        "payload": "restatement 19 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy20",
+        "payload": "restatement 20 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy21",
+        "payload": "restatement 21 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy22",
+        "payload": "restatement 22 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy23",
+        "payload": "restatement 23 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy24",
+        "payload": "restatement 24 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy25",
+        "payload": "restatement 25 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy26",
+        "payload": "restatement 26 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy27",
+        "payload": "restatement 27 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy28",
+        "payload": "restatement 28 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy29",
+        "payload": "restatement 29 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy30",
+        "payload": "restatement 30 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy31",
+        "payload": "restatement 31 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy32",
+        "payload": "restatement 32 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy33",
+        "payload": "restatement 33 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy34",
+        "payload": "restatement 34 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy35",
+        "payload": "restatement 35 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy36",
+        "payload": "restatement 36 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy37",
+        "payload": "restatement 37 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy38",
+        "payload": "restatement 38 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy39",
+        "payload": "restatement 39 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy40",
+        "payload": "restatement 40 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy41",
+        "payload": "restatement 41 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy42",
+        "payload": "restatement 42 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy43",
+        "payload": "restatement 43 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy44",
+        "payload": "restatement 44 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy45",
+        "payload": "restatement 45 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy46",
+        "payload": "restatement 46 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy47",
+        "payload": "restatement 47 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy48",
+        "payload": "restatement 48 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy49",
+        "payload": "restatement 49 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy50",
+        "payload": "restatement 50 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy51",
+        "payload": "restatement 51 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy52",
+        "payload": "restatement 52 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy53",
+        "payload": "restatement 53 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy54",
+        "payload": "restatement 54 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy55",
+        "payload": "restatement 55 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy56",
+        "payload": "restatement 56 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy57",
+        "payload": "restatement 57 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy58",
+        "payload": "restatement 58 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy59",
+        "payload": "restatement 59 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy60",
+        "payload": "restatement 60 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy61",
+        "payload": "restatement 61 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy62",
+        "payload": "restatement 62 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-0-copy63",
+        "payload": "restatement 63 of report test-0-0 series 0",
+        "risk": 0.028528537730656105,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy1",
+        "confidence": 0.839510872238361,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy1",
+        "confidence": 0.6379026194802766,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy5",
+        "confidence": 0.5562209076765108,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy7",
+        "confidence": 0.6578680689981183,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy7",
+        "confidence": 0.648867090146913,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy8",
+        "confidence": 0.7772895780923113,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy9",
+        "confidence": 0.44122096332509686,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy10",
+        "confidence": 0.49583572476470517,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy11",
+        "confidence": 0.9253056250297436,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy12",
+        "confidence": 0.6472943751831104,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy13",
+        "confidence": 0.7990228596487642,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy14",
+        "confidence": 0.5664008975997726,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy15",
+        "confidence": 0.9287652454423989,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy16",
+        "confidence": 0.8999429189048883,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy18",
+        "confidence": 0.5573981916274171,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy19",
+        "confidence": 0.8588004037888515,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy20",
+        "confidence": 0.6828845587543164,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy21",
+        "confidence": 0.7567161366914515,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy22",
+        "confidence": 0.9725159221727121,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy22",
+        "confidence": 0.9481565364061257,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy23",
+        "confidence": 0.7601240204461157,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy24",
+        "confidence": 0.8168216973049272,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy25",
+        "confidence": 0.4718889033962588,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy26",
+        "confidence": 0.6755454530405133,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy27",
+        "confidence": 0.6782537299756508,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy28",
+        "confidence": 0.7136512608677388,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy30",
+        "confidence": 0.7653382078285496,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy31",
+        "confidence": 0.7687107368645478,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy32",
+        "confidence": 0.42190657276792704,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy33",
+        "confidence": 0.479703054347846,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy34",
+        "confidence": 0.9497094124418751,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy35",
+        "confidence": 0.8749917729933946,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy35",
+        "confidence": 0.4993426423485891,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy36",
+        "confidence": 0.8985680662996856,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy36",
+        "confidence": 0.6839268260948805,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy37",
+        "confidence": 0.9621848912678621,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy37",
+        "confidence": 0.449243704289235,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy38",
+        "confidence": 0.8386231855299933,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy38",
+        "confidence": 0.72499230146457,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy39",
+        "confidence": 0.7017796264470126,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy40",
+        "confidence": 0.6514408166205131,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy41",
+        "confidence": 0.8621675961212654,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy41",
+        "confidence": 0.363046038247369,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy42",
+        "confidence": 0.9256064190997109,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy44",
+        "confidence": 0.6726578091593879,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy44",
+        "confidence": 0.5519060903426867,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy45",
+        "confidence": 0.3767700289274478,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy46",
+        "confidence": 0.6172421594565711,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy46",
+        "confidence": 0.8728685866044239,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy48",
+        "confidence": 0.6321518540477014,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r5",
+        "right": "test-0-0-copy48",
+        "confidence": 0.5683488027819135,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy49",
+        "confidence": 0.9186846100359423,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy50",
+        "confidence": 0.8756897778279764,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy53",
+        "confidence": 0.6378787467990502,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy55",
+        "confidence": 0.3791153146778195,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy56",
+        "confidence": 0.7979233653887228,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy56",
+        "confidence": 0.6791544437196018,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r3",
+        "right": "test-0-0-copy57",
+        "confidence": 0.5393282874571149,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r2",
+        "right": "test-0-0-copy58",
+        "confidence": 0.5977529934060264,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r4",
+        "right": "test-0-0-copy59",
+        "confidence": 0.586483765811446,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy60",
+        "confidence": 0.7181959231774455,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy61",
+        "confidence": 0.6785928094520046,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r0",
+        "right": "test-0-0-copy62",
+        "confidence": 0.8741439343738988,
+        "verified": false
+      },
+      {
+        "left": "test-0-0-r1",
+        "right": "test-0-0-copy62",
+        "confidence": 0.7899902361788356,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.028528537730656105,
+        0.11393027587701562,
+        0.11769366032783568,
+        0.3656724256539273,
+        0.09684214953389399,
+        0.029681425719981926
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.028528537730656105,
+      "upper": 0.03379389298787363,
+      "center": 0.031161215359264867,
+      "canonical_reports": 70,
+      "partition_count": 3,
+      "min_groups": 14,
+      "max_groups": 54,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.028528537730656105,
+      "mean": 0.036831069851504306,
+      "median": 0.028528537730656105,
+      "log_pool": 0.03156670715534572,
+      "exact_dedup": 0.03683106985150431,
+      "fixed_partition": 0.029067663193048845,
+      "dempster_ss": 3.260405239070066e-85,
+      "cautious_ss": 0.02852853773065611,
+      "envelope_b0": 0.033696386409036265,
+      "envelope_b1": 0.03379389298787363,
+      "envelope_center": 0.031161215359264867
+    }
+  },
+  {
+    "scenario": "variable_forged",
+    "evidence": [
+      {
+        "record_id": "test-0-1-r0",
+        "payload": "measurement test-0-1 origin 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r1",
+        "payload": "measurement test-0-1 origin 1",
+        "risk": 0.28623589417338396,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r2",
+        "payload": "measurement test-0-1 origin 2",
+        "risk": 0.25545972885311047,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r3",
+        "payload": "measurement test-0-1 origin 3",
+        "risk": 0.844109198753538,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r4",
+        "payload": "measurement test-0-1 origin 4",
+        "risk": 0.34987630083742144,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-r5",
+        "payload": "measurement test-0-1 origin 5",
+        "risk": 0.05522792776503985,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy0",
+        "payload": "restatement 0 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy1",
+        "payload": "restatement 1 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy2",
+        "payload": "restatement 2 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy3",
+        "payload": "restatement 3 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy4",
+        "payload": "restatement 4 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy5",
+        "payload": "restatement 5 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy6",
+        "payload": "restatement 6 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy7",
+        "payload": "restatement 7 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy8",
+        "payload": "restatement 8 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy9",
+        "payload": "restatement 9 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy10",
+        "payload": "restatement 10 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy11",
+        "payload": "restatement 11 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy12",
+        "payload": "restatement 12 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy13",
+        "payload": "restatement 13 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy14",
+        "payload": "restatement 14 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy15",
+        "payload": "restatement 15 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy16",
+        "payload": "restatement 16 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy17",
+        "payload": "restatement 17 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy18",
+        "payload": "restatement 18 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy19",
+        "payload": "restatement 19 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy20",
+        "payload": "restatement 20 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy21",
+        "payload": "restatement 21 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      },
+      {
+        "record_id": "test-0-1-copy22",
+        "payload": "restatement 22 of report test-0-1 series 0",
+        "risk": 0.022839306345755123,
+        "channel": "report"
+      }
+    ],
+    "links": [
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy0",
+        "confidence": 0.7600381372916399,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r2",
+        "right": "test-0-1-copy0",
+        "confidence": 0.6571081689982969,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy1",
+        "confidence": 0.8060801410307453,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy2",
+        "confidence": 0.8999885915221881,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy3",
+        "confidence": 0.7358324882821365,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy4",
+        "confidence": 0.5829430299519212,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy6",
+        "confidence": 0.9222374423825932,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy7",
+        "confidence": 0.8403610698281697,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r1",
+        "right": "test-0-1-copy8",
+        "confidence": 0.7970681857034181,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy9",
+        "confidence": 0.7698110787301645,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r3",
+        "right": "test-0-1-copy9",
+        "confidence": 0.3227451474773872,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy10",
+        "confidence": 0.7013511897354796,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r5",
+        "right": "test-0-1-copy10",
+        "confidence": 0.30728088562890893,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy11",
+        "confidence": 0.7787353233488339,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy13",
+        "confidence": 0.6702764590327711,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy14",
+        "confidence": 0.7124635780208652,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r4",
+        "right": "test-0-1-copy14",
+        "confidence": 0.7917255681262874,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r5",
+        "right": "test-0-1-copy15",
+        "confidence": 0.31315824521310415,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r2",
+        "right": "test-0-1-copy16",
+        "confidence": 0.6257861425360738,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy17",
+        "confidence": 0.7759355312607458,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r2",
+        "right": "test-0-1-copy18",
+        "confidence": 0.7683059822681951,
+        "verified": false
+      },
+      {
+        "left": "test-0-1-r0",
+        "right": "test-0-1-copy20",
+        "confidence": 0.9844264895826279,
+        "verified": false
+      }
+    ],
+    "evaluation_only": {
+      "label": 0,
+      "latent_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "true_root_scores": [
+        0.022839306345755123,
+        0.28623589417338396,
+        0.25545972885311047,
+        0.844109198753538,
+        0.34987630083742144,
+        0.05522792776503985
+      ],
+      "compromised_roots": [
+        0
+      ]
+    },
+    "fusion": {
+      "lower": 0.033546245215649736,
+      "upper": 0.07348240924374819,
+      "center": 0.05351432722969896,
+      "canonical_reports": 29,
+      "partition_count": 3,
+      "min_groups": 7,
+      "max_groups": 26,
+      "budget": 1
+    },
+    "scores": {
+      "single": 0.022839306345755123,
+      "mean": 0.08065697940277991,
+      "median": 0.022839306345755123,
+      "log_pool": 0.037761238558247805,
+      "exact_dedup": 0.08065697940277991,
+      "fixed_partition": 0.06327760404550349,
+      "dempster_ss": 4.167711769849709e-34,
+      "cautious_ss": 0.11234167502638492,
+      "envelope_b0": 0.07153459759382538,
+      "envelope_b1": 0.07348240924374819,
+      "envelope_center": 0.05351432722969896
+    }
+  }
+]

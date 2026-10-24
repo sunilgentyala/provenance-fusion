@@ -1,0 +1,8 @@
+{
+  "seed": 0,
+  "models": 4,
+  "verified_against_recorded_test_scores": true,
+  "test_texts_checked": 131,
+  "security_note": "Load only models shipped with this trusted research package; joblib is a Python object format",
+  "model_type": "classical TF-IDF classifiers, not LLMs"
+}

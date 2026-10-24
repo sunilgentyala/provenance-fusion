@@ -1,0 +1,11 @@
+clean checked
+exact_copy checked
+paraphrase checked
+missing_lineage checked
+forged_lineage checked
+no_lineage checked
+two_compromised checked
+shared_error checked
+variable_copies checked
+multiplicity_shift checked
+variable_forged checked

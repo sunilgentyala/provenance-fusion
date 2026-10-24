@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "provenance-fusion: exact source-deletion score envelopes for evidence fusion under uncertain provenance"
+version: 0.1.0
+type: software
+license: MIT
+authors:
+  - family-names: Gentyala
+    given-names: Sunil
+    email: sunil.gentyala@ieee.org
+  - family-names: Darisi
+    given-names: Suresh Kumar
+  - family-names: Kasturi
+    given-names: Akhila
+  - family-names: Shariff
+    given-names: Vahiduddin

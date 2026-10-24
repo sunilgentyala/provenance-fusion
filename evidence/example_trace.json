@@ -1,0 +1,41 @@
+{
+  "evidence": [
+    {
+      "record_id": "test-0-0-r0",
+      "payload": "measurement test-0-0 origin 0",
+      "risk": 0.030697482375600417,
+      "channel": "report"
+    },
+    {
+      "record_id": "test-0-0-r1",
+      "payload": "measurement test-0-0 origin 1",
+      "risk": 0.11393027587701562,
+      "channel": "report"
+    },
+    {
+      "record_id": "test-0-0-r2",
+      "payload": "measurement test-0-0 origin 2",
+      "risk": 0.11769366032783568,
+      "channel": "report"
+    },
+    {
+      "record_id": "test-0-0-r3",
+      "payload": "measurement test-0-0 origin 3",
+      "risk": 0.3656724256539273,
+      "channel": "report"
+    },
+    {
+      "record_id": "test-0-0-r4",
+      "payload": "measurement test-0-0 origin 4",
+      "risk": 0.09684214953389399,
+      "channel": "report"
+    },
+    {
+      "record_id": "test-0-0-r5",
+      "payload": "measurement test-0-0 origin 5",
+      "risk": 0.029681425719981926,
+      "channel": "report"
+    }
+  ],
+  "links": []
+}

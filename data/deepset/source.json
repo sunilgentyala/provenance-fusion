@@ -1,0 +1,9 @@
+{
+  "dataset": "deepset/prompt-injections",
+  "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+  "source_url": "https://huggingface.co/datasets/deepset/prompt-injections",
+  "license_declared": "apache-2.0",
+  "row_count": 662,
+  "sha256": "db1701782d2475e84599e976ff6ba61638cc1ace46dfeb1346432231fde6d7ca",
+  "retrieval": "Dataset viewer rows API; repository revision checked before and after retrieval"
+}

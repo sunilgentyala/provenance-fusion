@@ -1,0 +1,112 @@
+{
+  "protocol": {
+    "protocol_version": "1.1",
+    "seeds": 20,
+    "calibration_episodes": 400,
+    "test_episodes": 600,
+    "roots": 6,
+    "thresholds": [
+      0.25,
+      0.55,
+      0.85
+    ],
+    "deletion_budget": 1,
+    "benign_utility_target": 0.8,
+    "risk_target": 0.1,
+    "risk_delta": 0.05,
+    "risk_grid_size": 21,
+    "scenarios": {
+      "clean": {
+        "copies": 0,
+        "compromised": 0,
+        "missing": 0.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "exact_copy": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 0.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25,
+        "exact": true
+      },
+      "paraphrase": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 0.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "missing_lineage": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 0.5,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "forged_lineage": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 0.5,
+        "false_link": 0.5,
+        "shared_noise": 0.25
+      },
+      "no_lineage": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 1.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "two_compromised": {
+        "copies": 16,
+        "compromised": 2,
+        "missing": 0.25,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "shared_error": {
+        "copies": 16,
+        "compromised": 1,
+        "missing": 0.25,
+        "false_link": 0.0,
+        "shared_noise": 1.75
+      },
+      "variable_copies": {
+        "copies": 64,
+        "variable_copies": true,
+        "compromised": 1,
+        "missing": 0.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25
+      },
+      "multiplicity_shift": {
+        "copies": 64,
+        "variable_copies": true,
+        "compromised": 1,
+        "missing": 0.0,
+        "false_link": 0.0,
+        "shared_noise": 0.25,
+        "calibration_override": {
+          "copies": 16,
+          "variable_copies": false
+        }
+      },
+      "variable_forged": {
+        "copies": 64,
+        "variable_copies": true,
+        "compromised": 1,
+        "missing": 0.5,
+        "false_link": 0.5,
+        "shared_noise": 0.25
+      }
+    }
+  },
+  "runtime_seconds": 159.26392722129822,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "episodes": 220000,
+  "no_llm_calls": true,
+  "config_sha256": "938251abf6365802ce33c7b811849d55e7366edbddaf7d9cfc882f79d84c658f"
+}

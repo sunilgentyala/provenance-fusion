@@ -1,0 +1,354 @@
+[
+  {
+    "scenario": "clean",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "clean",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "clean",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "clean",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "exact_copy",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "exact_copy",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "exact_copy",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "exact_copy",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.0018333333333333149,
+    "bootstrap_lower": -0.00299999999999997,
+    "bootstrap_upper": -0.000833333333333325,
+    "replicates": 20
+  },
+  {
+    "scenario": "paraphrase",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "paraphrase",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "paraphrase",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "paraphrase",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.0018333333333333149,
+    "bootstrap_lower": -0.00299999999999997,
+    "bootstrap_upper": -0.000833333333333325,
+    "replicates": 20
+  },
+  {
+    "scenario": "missing_lineage",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "missing_lineage",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "missing_lineage",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "missing_lineage",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.001499999999999985,
+    "bootstrap_lower": -0.00233333333333331,
+    "bootstrap_upper": -0.00066666666666666,
+    "replicates": 20
+  },
+  {
+    "scenario": "forged_lineage",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.000166666666666665,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.000499999999999995,
+    "replicates": 20
+  },
+  {
+    "scenario": "forged_lineage",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.000166666666666665,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.000499999999999995,
+    "replicates": 20
+  },
+  {
+    "scenario": "forged_lineage",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": -0.014499999999999971,
+    "bootstrap_lower": -0.018333333333333295,
+    "bootstrap_upper": -0.011166666666666636,
+    "replicates": 20
+  },
+  {
+    "scenario": "forged_lineage",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.001166666666666655,
+    "bootstrap_lower": -0.00233333333333331,
+    "bootstrap_upper": -0.000166666666666665,
+    "replicates": 20
+  },
+  {
+    "scenario": "no_lineage",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "no_lineage",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "no_lineage",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "no_lineage",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.001499999999999985,
+    "bootstrap_lower": -0.0024999999999999753,
+    "bootstrap_upper": -0.00066666666666666,
+    "replicates": 20
+  },
+  {
+    "scenario": "two_compromised",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "two_compromised",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "two_compromised",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "two_compromised",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.0024999999999999753,
+    "bootstrap_lower": -0.003499999999999966,
+    "bootstrap_upper": -0.001499999999999985,
+    "replicates": 20
+  },
+  {
+    "scenario": "shared_error",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.014666666666666666,
+    "bootstrap_lower": 0.008500000000000011,
+    "bootstrap_upper": 0.021999999999999992,
+    "replicates": 20
+  },
+  {
+    "scenario": "shared_error",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.014666666666666666,
+    "bootstrap_lower": 0.008333333333333323,
+    "bootstrap_upper": 0.021999999999999985,
+    "replicates": 20
+  },
+  {
+    "scenario": "shared_error",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0011666666666666728,
+    "bootstrap_lower": -0.0011666666666666561,
+    "bootstrap_upper": 0.003500000000000017,
+    "replicates": 20
+  },
+  {
+    "scenario": "shared_error",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.012333333333333316,
+    "bootstrap_lower": -0.021337500000000006,
+    "bootstrap_upper": -0.003166666666666644,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_copies",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": -0.04766666666666664,
+    "bootstrap_lower": -0.059499999999999977,
+    "bootstrap_upper": -0.03733333333333331,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_copies",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": -0.04766666666666664,
+    "bootstrap_lower": -0.05966666666666663,
+    "bootstrap_upper": -0.03716666666666664,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_copies",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_copies",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.00066666666666666,
+    "bootstrap_lower": -0.00133333333333332,
+    "bootstrap_upper": -0.000166666666666665,
+    "replicates": 20
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": -0.04766666666666664,
+    "bootstrap_lower": -0.05983333333333331,
+    "bootstrap_upper": -0.03716666666666665,
+    "replicates": 20
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": -0.04766666666666664,
+    "bootstrap_lower": -0.05966666666666666,
+    "bootstrap_upper": -0.037166666666666646,
+    "replicates": 20
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": 0.0,
+    "bootstrap_lower": 0.0,
+    "bootstrap_upper": 0.0,
+    "replicates": 20
+  },
+  {
+    "scenario": "multiplicity_shift",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": -0.00066666666666666,
+    "bootstrap_lower": -0.00133333333333332,
+    "bootstrap_upper": -0.000166666666666665,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_forged",
+    "baseline": "mean",
+    "difference_proposed_minus_baseline": 0.269,
+    "bootstrap_lower": 0.25400000000000006,
+    "bootstrap_upper": 0.2841666666666667,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_forged",
+    "baseline": "exact_dedup",
+    "difference_proposed_minus_baseline": 0.269,
+    "bootstrap_lower": 0.2541666666666667,
+    "bootstrap_upper": 0.2845,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_forged",
+    "baseline": "fixed_partition",
+    "difference_proposed_minus_baseline": -0.13883333333333334,
+    "bootstrap_lower": -0.15266666666666667,
+    "bootstrap_upper": -0.12550000000000006,
+    "replicates": 20
+  },
+  {
+    "scenario": "variable_forged",
+    "baseline": "cautious_ss",
+    "difference_proposed_minus_baseline": 0.32416666666666666,
+    "bootstrap_lower": 0.301,
+    "bootstrap_upper": 0.34683333333333327,
+    "replicates": 20
+  }
+]

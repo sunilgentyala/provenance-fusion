@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "seeds": 20,
+  "calibration_episodes": 400,
+  "test_episodes": 600,
+  "roots": 6,
+  "thresholds": [0.25, 0.55, 0.85],
+  "deletion_budget": 1,
+  "benign_utility_target": 0.8,
+  "risk_target": 0.1,
+  "risk_delta": 0.05,
+  "risk_grid_size": 21,
+  "scenarios": {
+    "clean": {"copies": 0, "compromised": 0, "missing": 0.0, "false_link": 0.0, "shared_noise": 0.25},
+    "exact_copy": {"copies": 16, "compromised": 1, "missing": 0.0, "false_link": 0.0, "shared_noise": 0.25, "exact": true},
+    "paraphrase": {"copies": 16, "compromised": 1, "missing": 0.0, "false_link": 0.0, "shared_noise": 0.25},
+    "missing_lineage": {"copies": 16, "compromised": 1, "missing": 0.5, "false_link": 0.0, "shared_noise": 0.25},
+    "forged_lineage": {"copies": 16, "compromised": 1, "missing": 0.5, "false_link": 0.5, "shared_noise": 0.25},
+    "no_lineage": {"copies": 16, "compromised": 1, "missing": 1.0, "false_link": 0.0, "shared_noise": 0.25},
+    "two_compromised": {"copies": 16, "compromised": 2, "missing": 0.25, "false_link": 0.0, "shared_noise": 0.25},
+    "shared_error": {"copies": 16, "compromised": 1, "missing": 0.25, "false_link": 0.0, "shared_noise": 1.75}
+  }
+}

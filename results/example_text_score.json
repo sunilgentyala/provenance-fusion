@@ -1,0 +1,20 @@
+{
+  "text_sha256": "08ec1e6f3473a16e0c6459c69002dfe11af9cecc8f13f1270a38425b670cdff8",
+  "detector_scores": [
+    0.6549304992983462,
+    0.6588982220443664,
+    0.7652164108217402,
+    0.6811896186648949
+  ],
+  "fusion": {
+    "lower": 0.6650061133358692,
+    "upper": 0.7017680838436672,
+    "center": 0.6833870985897682,
+    "canonical_reports": 4,
+    "partition_count": 1,
+    "min_groups": 4,
+    "max_groups": 4,
+    "budget": 1
+  },
+  "scope": "Offline detector reports; shared input and training data; no live-agent security guarantee"
+}

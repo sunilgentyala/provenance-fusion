@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+results/*_predictions.jsonl.gz
+# Working drafts stay out of version control.
+manuscript/
+paper/
+output/
+*.docx
+*.tex
+*.bib

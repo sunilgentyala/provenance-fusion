@@ -1,0 +1,23 @@
+test_binomial_bound (test_properties.FusionProperties.test_binomial_bound) ... ok
+test_bounded_group_influence (test_properties.FusionProperties.test_bounded_group_influence) ... ok
+test_budget_expansion_monotonicity (test_properties.FusionProperties.test_budget_expansion_monotonicity) ... ok
+test_cautious_simple_support_idempotence (test_properties.FusionProperties.test_cautious_simple_support_idempotence) ... ok
+test_certificate_fallback (test_properties.FusionProperties.test_certificate_fallback) ... ok
+test_common_wrong_scores_are_not_corrected (test_properties.FusionProperties.test_common_wrong_scores_are_not_corrected) ... ok
+test_conditional_clean_score_containment (test_properties.FusionProperties.test_conditional_clean_score_containment) ... ok
+test_duplicate_invariance (test_properties.FusionProperties.test_duplicate_invariance) ... ok
+test_duplicate_with_link_remapping (test_properties.FusionProperties.test_duplicate_with_link_remapping) ... ok
+test_empty_input (test_properties.FusionProperties.test_empty_input) ... ok
+test_empty_input_rejects_invalid_budget (test_properties.FusionProperties.test_empty_input_rejects_invalid_budget) ... ok
+test_exact_envelope_against_all_subsets (test_properties.FusionProperties.test_exact_envelope_against_all_subsets) ... ok
+test_missing_lineage_can_exclude_true_group (test_properties.FusionProperties.test_missing_lineage_can_exclude_true_group) ... ok
+test_partition_expansion_monotonicity (test_properties.FusionProperties.test_partition_expansion_monotonicity) ... ok
+test_permutation_invariance (test_properties.FusionProperties.test_permutation_invariance) ... ok
+test_vacuity (test_properties.FusionProperties.test_vacuity) ... ok
+test_validation (test_properties.FusionProperties.test_validation) ... ok
+test_verified_links (test_properties.FusionProperties.test_verified_links) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.006s
+
+OK

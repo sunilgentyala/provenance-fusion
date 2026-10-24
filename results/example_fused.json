@@ -1,0 +1,12 @@
+{
+  "lower": 0.07776899876686552,
+  "upper": 0.1449671987536546,
+  "center": 0.11136809876026006,
+  "canonical_reports": 6,
+  "partition_count": 1,
+  "min_groups": 6,
+  "max_groups": 6,
+  "budget": 1,
+  "decision": "allow",
+  "interpretation": "Score sensitivity interval, not a probability confidence interval"
+}
