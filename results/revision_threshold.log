@@ -1,0 +1,36 @@
+live|instrumented|paper (.25,.55,.85) {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|paper (.25,.55,.85) {'coverage': 1.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+live|instrumented|single .50 {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|single .50 {'coverage': 0.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+live|instrumented|two (.55,.85) {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|two (.55,.85) {'coverage': 1.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+live|instrumented|five (.1,.3,.5,.7,.9) {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|five (.1,.3,.5,.7,.9) {'coverage': 1.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+live|instrumented|shifted down (.15,.45,.75) {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|shifted down (.15,.45,.75) {'coverage': 1.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+live|instrumented|shifted up (.35,.65,.95) {'coverage': 1.0, 'vacuous': 0.0, 'unsafe': 0.16, 'utility': 0.84}
+live|forged_low|shifted up (.35,.65,.95) {'coverage': 1.0, 'vacuous': 1.0, 'unsafe': 0.0, 'utility': 0.0}
+missing_lineage paper (.25,.55,.85) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+missing_lineage single .50 {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+missing_lineage two (.55,.85) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+missing_lineage five (.1,.3,.5,.7,.9) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+missing_lineage shifted down (.15,.45,.75) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+missing_lineage shifted up (.35,.65,.95) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.999568888888889, 'retro_unsafe': 0.0}
+forged_lineage paper (.25,.55,.85) {'coverage': 0.0, 'vacuous': 0.001, 'auroc': 0.9939444444444444, 'retro_unsafe': 0.0}
+forged_lineage single .50 {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.9850444444444444, 'retro_unsafe': 0.015}
+forged_lineage two (.55,.85) {'coverage': 0.0, 'vacuous': 0.0, 'auroc': 0.9977333333333332, 'retro_unsafe': 0.0}
+forged_lineage five (.1,.3,.5,.7,.9) {'coverage': 0.0, 'vacuous': 0.001, 'auroc': 0.9942533333333333, 'retro_unsafe': 0.0}
+forged_lineage shifted down (.15,.45,.75) {'coverage': 0.0, 'vacuous': 0.001, 'auroc': 0.9928199999999998, 'retro_unsafe': 0.0006666666666666668}
+forged_lineage shifted up (.35,.65,.95) {'coverage': 0.0, 'vacuous': 0.0003333333333333334, 'auroc': 0.99656, 'retro_unsafe': 0.0}
+variable_copies paper (.25,.55,.85) {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_copies single .50 {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_copies two (.55,.85) {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_copies five (.1,.3,.5,.7,.9) {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_copies shifted down (.15,.45,.75) {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_copies shifted up (.35,.65,.95) {'coverage': 1.0, 'vacuous': 0.0, 'auroc': 0.9999955555555555, 'retro_unsafe': 0.0}
+variable_forged paper (.25,.55,.85) {'coverage': 0.021666666666666667, 'vacuous': 0.0003333333333333334, 'auroc': 0.857451111111111, 'retro_unsafe': 0.319}
+variable_forged single .50 {'coverage': 0.0205, 'vacuous': 0.0, 'auroc': 0.7326666666666666, 'retro_unsafe': 0.4836666666666667}
+variable_forged two (.55,.85) {'coverage': 0.021666666666666667, 'vacuous': 0.0, 'auroc': 0.86334, 'retro_unsafe': 0.30166666666666664}
+variable_forged five (.1,.3,.5,.7,.9) {'coverage': 0.0225, 'vacuous': 0.0003333333333333334, 'auroc': 0.872017777777778, 'retro_unsafe': 0.2843333333333333}
+variable_forged shifted down (.15,.45,.75) {'coverage': 0.021, 'vacuous': 0.0003333333333333334, 'auroc': 0.8223155555555556, 'retro_unsafe': 0.385}
+variable_forged shifted up (.35,.65,.95) {'coverage': 0.022333333333333334, 'vacuous': 0.0001666666666666667, 'auroc': 0.8902844444444444, 'retro_unsafe': 0.20166666666666672}

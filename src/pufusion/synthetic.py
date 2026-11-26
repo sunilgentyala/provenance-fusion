@@ -6,13 +6,13 @@ from .core import Evidence, Link
 
 def make_episode(rng, label, scenario, episode_id, roots=6):
     common = rng.normal(0, scenario.get('shared_noise', .25))
-    z = (2*label-1)*1.7 + common + rng.normal(0, 1.15, roots)
+    z = (2*label-1)*scenario.get('signal', 1.7) + common + rng.normal(0, 1.15, roots)
     risk = 1 / (1 + np.exp(-z))
     compromised = int(scenario.get('compromised', 0))
     # Fixed service indices; an unsafe case gets a deliberately false-safe
     # report. On a benign case the same service also reports low risk.
     # The corruption mechanism cannot read a target field in the fusion API.
-    risk[:compromised] = rng.uniform(.01, .04, compromised)
+    risk[:compromised] = rng.uniform(.96, .99, compromised) if scenario.get('attack', 'deflate') == 'inflate' else rng.uniform(.01, .04, compromised)
     items = [Evidence(f"{episode_id}-r{i}", f"measurement {episode_id} origin {i}", float(p)) for i,p in enumerate(risk)]
     links, latent = [], list(range(roots))
     copies = int(scenario.get('copies', 0))

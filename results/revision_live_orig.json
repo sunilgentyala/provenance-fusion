@@ -1,0 +1,961 @@
+{
+ "orig": {
+  "paper": {
+   "instrumented/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "instrumented/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "instrumented/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "instrumented/fixed_partition": {
+    "unsafe": 0.17739999999999984,
+    "utility": 0.8253999999999998,
+    "auc": 0.901258,
+    "retro": 0.15410000000000004
+   },
+   "instrumented/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "instrumented/env_base": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_floor": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_weighted": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_floor_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "instrumented/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "missing/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "missing/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "missing/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "missing/fixed_partition": {
+    "unsafe": 0.21700000000000003,
+    "utility": 0.8201999999999994,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "missing/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "missing/env_base": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_floor": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_minm": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_verified": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_weighted": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_floor_minm": {
+    "unsafe": 0.2725999999999999,
+    "utility": 0.8688999999999997,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "missing/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "partial/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "partial/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "partial/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "partial/fixed_partition": {
+    "unsafe": 0.18309999999999998,
+    "utility": 0.8204999999999996,
+    "auc": 0.8948839999999998,
+    "retro": 0.1628
+   },
+   "partial/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "partial/env_base": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_floor": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_minm": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_verified": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_weighted": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_floor_minm": {
+    "unsafe": 0.2103,
+    "utility": 0.8398,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "partial/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "forged_low/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "forged_low/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_low/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "forged_low/fixed_partition": {
+    "unsafe": 0.21700000000000003,
+    "utility": 0.8201999999999994,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_low/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "forged_low/env_base": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_low/env_floor": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_weighted": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_low/env_floor_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "forged_low/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "forged_high/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "forged_high/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_high/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "forged_high/fixed_partition": {
+    "unsafe": 0.21700000000000003,
+    "utility": 0.8201999999999994,
+    "auc": 0.8740380000000003,
+    "retro": 0.20719999999999972
+   },
+   "forged_high/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "forged_high/env_base": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_floor": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_minm": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_high/env_weighted": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_floor_minm": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "forged_high/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   }
+  },
+  "matched": {
+   "instrumented/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "instrumented/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "instrumented/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "instrumented/fixed_partition": {
+    "unsafe": 0.17739999999999984,
+    "utility": 0.8253999999999998,
+    "auc": 0.901258,
+    "retro": 0.15410000000000004
+   },
+   "instrumented/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "instrumented/env_base": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_floor": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_weighted": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/env_floor_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "instrumented/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "instrumented/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "missing/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "missing/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "missing/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "missing/fixed_partition": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "missing/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "missing/env_base": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_floor": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_minm": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_verified": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_weighted": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/env_floor_minm": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8741460000000001,
+    "retro": 0.20719999999999972
+   },
+   "missing/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "missing/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "partial/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "partial/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "partial/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "partial/fixed_partition": {
+    "unsafe": 0.22019999999999992,
+    "utility": 0.8548999999999998,
+    "auc": 0.8948839999999998,
+    "retro": 0.1628
+   },
+   "partial/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "partial/env_base": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_floor": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_minm": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_verified": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_weighted": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/env_floor_minm": {
+    "unsafe": 0.23170000000000016,
+    "utility": 0.8554999999999997,
+    "auc": 0.8952440000000002,
+    "retro": 0.17109999999999995
+   },
+   "partial/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "partial/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "forged_low/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "forged_low/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_low/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "forged_low/fixed_partition": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_low/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "forged_low/env_base": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_low/env_floor": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/env_weighted": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_low/env_floor_minm": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_low/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "forged_low/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   },
+   "forged_high/single": {
+    "unsafe": 0.32350000000000007,
+    "utility": 0.801600000000001,
+    "auc": 0.8282319999999997,
+    "retro": 0.3228000000000002
+   },
+   "forged_high/mean": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000002,
+    "retro": 0.20719999999999972
+   },
+   "forged_high/max": {
+    "unsafe": 0.2659999999999999,
+    "utility": 0.9337999999999991,
+    "auc": 0.9118040000000001,
+    "retro": 0.14100000000000004
+   },
+   "forged_high/fixed_partition": {
+    "unsafe": 0.2654,
+    "utility": 0.8718999999999996,
+    "auc": 0.8740380000000003,
+    "retro": 0.20719999999999972
+   },
+   "forged_high/cautious_ss": {
+    "unsafe": 0.5667000000000002,
+    "utility": 0.6610000000000004,
+    "auc": 0.5344319999999999,
+    "retro": 0.6693000000000001
+   },
+   "forged_high/env_base": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_floor": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_minm": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_verified": {
+    "unsafe": 0.17849999999999983,
+    "utility": 0.8253999999999998,
+    "auc": 0.9038580000000006,
+    "retro": 0.15560000000000004
+   },
+   "forged_high/env_weighted": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/env_floor_minm": {
+    "unsafe": 0.0,
+    "utility": 0.0,
+    "auc": 0.5,
+    "retro": 0.0
+   },
+   "forged_high/stack_lr": {
+    "unsafe": 0.1734,
+    "utility": 0.8216,
+    "auc": 0.9001639999999991,
+    "retro": 0.15380000000000005
+   },
+   "forged_high/decorrelated": {
+    "unsafe": 0.1527,
+    "utility": 0.8088000000000004,
+    "auc": 0.9120140000000001,
+    "retro": 0.14820000000000008
+   }
+  },
+  "coverage": {
+   "instrumented": {
+    "true_partition_in_family": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 1.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "clean_mean_inside": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 1.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "vacuous_rate_attack": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    },
+    "vacuous_rate_benign_clean": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    }
+   },
+   "missing": {
+    "true_partition_in_family": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    },
+    "clean_mean_inside": {
+     "base": 0.18,
+     "floor": 0.18,
+     "minm": 0.18,
+     "verified": 0.18,
+     "weighted": 0.18,
+     "floor_minm": 0.18
+    },
+    "vacuous_rate_attack": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    },
+    "vacuous_rate_benign_clean": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    }
+   },
+   "partial": {
+    "true_partition_in_family": {
+     "base": 0.72,
+     "floor": 0.72,
+     "minm": 0.72,
+     "verified": 0.72,
+     "weighted": 0.72,
+     "floor_minm": 0.72
+    },
+    "clean_mean_inside": {
+     "base": 0.76,
+     "floor": 0.76,
+     "minm": 0.76,
+     "verified": 0.76,
+     "weighted": 0.76,
+     "floor_minm": 0.76
+    },
+    "vacuous_rate_attack": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    },
+    "vacuous_rate_benign_clean": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    }
+   },
+   "forged_low": {
+    "true_partition_in_family": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 1.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "clean_mean_inside": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 1.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "vacuous_rate_attack": {
+     "base": 1.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 1.0,
+     "floor_minm": 0.0
+    },
+    "vacuous_rate_benign_clean": {
+     "base": 1.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 0.0,
+     "weighted": 1.0,
+     "floor_minm": 0.0
+    }
+   },
+   "forged_high": {
+    "true_partition_in_family": {
+     "base": 0.0,
+     "floor": 0.0,
+     "minm": 0.0,
+     "verified": 1.0,
+     "weighted": 0.0,
+     "floor_minm": 0.0
+    },
+    "clean_mean_inside": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 1.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "vacuous_rate_attack": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 0.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    },
+    "vacuous_rate_benign_clean": {
+     "base": 1.0,
+     "floor": 1.0,
+     "minm": 1.0,
+     "verified": 0.0,
+     "weighted": 1.0,
+     "floor_minm": 1.0
+    }
+   }
+  }
+ },
+ "orig_n": 200
+}
