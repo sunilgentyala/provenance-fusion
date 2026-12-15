@@ -1,5 +1,9 @@
 # provenance-fusion
 
+[![CI](https://github.com/sunilgentyala/provenance-fusion/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/provenance-fusion/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](pyproject.toml)
+
 Reference implementation and experiment suite for **provenance uncertainty envelopes**: a way to fuse risk reports from LLM agent security monitors when you do not know which reports share an upstream failure.
 
 Given a set of reports and a finite family of candidate source groupings, the envelope returns the exact minimum and maximum of the group-averaged score after removing up to `b` source groups. The interval is a *score sensitivity envelope*. It is not a probability, and it says nothing about whether the underlying security label is right.
@@ -17,7 +21,7 @@ With logged lineage, grouping reports by origin limits what a compromised summar
 | Path | Contents |
 |---|---|
 | `src/pufusion/` | Fusion core, baselines, calibration, controlled generator |
-| `tests/` | 22 property tests, including enumeration against all deletion subsets, randomized containment checks and the forged-link vacuity case |
+| `tests/` | 28 tests (22 property tests and 6 remedy tests), including enumeration against all deletion subsets, randomized containment checks and the forged-link vacuity case |
 | `scripts/` | Experiments, text replay, live pipeline, live fusion, structural diagnostics, summaries, figures, verification |
 | `configs/` | Original (8 conditions) and extended (11 conditions) protocols |
 | `data/` | Pinned public inputs with their license notices |
@@ -49,6 +53,15 @@ python scripts/run_tests.py
 python scripts/fuse_trace.py evidence/example_trace.json
 python scripts/score_text.py README.md
 ```
+
+`fuse_trace.py` on the bundled example prints the interval for six independent reports:
+
+```json
+{"lower": 0.0778, "upper": 0.1450, "center": 0.1114, "canonical_reports": 6,
+ "partition_count": 1, "budget": 1, "decision": "allow"}
+```
+
+`requirements-lock.txt` pins `pandas==2.2.3`, which has no wheel for Python 3.14. On 3.14, install `pandas>=2.3` in its place.
 
 ## Reproduce the study
 
