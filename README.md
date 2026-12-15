@@ -4,6 +4,10 @@ Reference implementation and experiment suite for **provenance uncertainty envel
 
 Given a set of reports and a finite family of candidate source groupings, the envelope returns the exact minimum and maximum of the group-averaged score after removing up to `b` source groups. The interval is a *score sensitivity envelope*. It is not a probability, and it says nothing about whether the underlying security label is right.
 
+## Paper
+
+This repository accompanies the accepted article *Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface* (S. Gentyala, S. K. Darisi, A. Kasturi, V. Shariff), accepted for publication in *Information Sciences* (Elsevier, article reference INS_124595, in production). The DOI will be added here when it is assigned. Please cite the article when you use the envelope, the baselines or the results; see `CITATION.cff`.
+
 ## Findings in one paragraph
 
 With logged lineage, grouping reports by origin limits what a compromised summarizer can do to a fused score, and the true grouping was always in the candidate family. That protection is not specific to the envelope: fixed grouping, logistic stacking and decorrelated weights did as well, and a maximum rule matched them at a retuned threshold. Without lineage the envelope gave no benefit, and **one forged link makes its interval `[0, 1]`**, so the monitor defers every case even though the true grouping is still in the family. Details and numbers are in [`docs/RESULTS.md`](docs/RESULTS.md).

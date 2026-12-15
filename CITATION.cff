@@ -14,3 +14,17 @@ authors:
     given-names: Akhila
   - family-names: Shariff
     given-names: Vahiduddin
+preferred-citation:
+  type: article
+  title: "Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface"
+  journal: "Information Sciences"
+  status: in-press
+  authors:
+    - family-names: Gentyala
+      given-names: Sunil
+    - family-names: Darisi
+      given-names: Suresh Kumar
+    - family-names: Kasturi
+      given-names: Akhila
+    - family-names: Shariff
+      given-names: Vahiduddin
