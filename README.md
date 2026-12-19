@@ -28,7 +28,8 @@ With logged lineage, grouping reports by origin limits what a compromised summar
 | `models/` | Four fitted classical detectors (seed 0) used to check score reproducibility |
 | `results/` | Raw metrics, summaries, paired contrasts, structural diagnostics, live-pipeline replies and fusion results, logs |
 | `evidence/` | Text splits, example and representative traces |
-| `figures/` | Plots generated from `results/` |
+
+Plots are not stored here. Run `python scripts/make_figures.py` and `python scripts/revision_figures.py` to regenerate them in `figures/`. The figures as published in the article are © Elsevier and are not covered by the MIT license.
 
 ## What was run
 
