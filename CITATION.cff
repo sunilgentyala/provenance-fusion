@@ -19,6 +19,8 @@ preferred-citation:
   title: "Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface"
   journal: "Information Sciences"
   status: in-press
+  year: 2026
+  doi: "10.1016/j.ins.2026.124595"
   authors:
     - family-names: Gentyala
       given-names: Sunil

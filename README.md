@@ -10,7 +10,7 @@ Given a set of reports and a finite family of candidate source groupings, the en
 
 ## Paper
 
-This repository accompanies the accepted article *Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface* (S. Gentyala, S. K. Darisi, A. Kasturi, V. Shariff), accepted for publication in *Information Sciences* (Elsevier, article reference INS_124595, in production). The DOI will be added here when it is assigned. Please cite the article when you use the envelope, the baselines or the results; see `CITATION.cff`.
+This repository accompanies the article *Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface* (S. Gentyala, S. K. Darisi, A. Kasturi, V. Shariff), published online in *Information Sciences* (Elsevier, 2026, journal pre-proof): [https://doi.org/10.1016/j.ins.2026.124595](https://doi.org/10.1016/j.ins.2026.124595). Please cite the article when you use the envelope, the baselines or the results; see `CITATION.cff`.
 
 ## Findings in one paragraph
 
